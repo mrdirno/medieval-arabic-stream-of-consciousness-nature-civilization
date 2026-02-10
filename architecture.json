@@ -1,0 +1,72 @@
+{
+  "book_id": "medieval-arabic-stream-of-consciousness-nature-civilization",
+  "title": "The Desert's Memory of a Wound",
+  "tagline": "A scribe lost in the desert confronts the brutal hierarchy of need, where the mind's cultivated gardens are scoured away by the unrelenting wind of thirst.",
+  "target_words": 68355,
+  "actual_words": 68355,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Tyranny of Thirst",
+    "The Fragility of Knowledge",
+    "The Erosion of Self",
+    "Civilization's False Promise"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Hammer and the Coin",
+      "words": 6214
+    },
+    {
+      "ch": 2,
+      "title": "A Question of Thirst",
+      "words": 6214
+    },
+    {
+      "ch": 3,
+      "title": "The Heartbeat of Roasted Barley",
+      "words": 6214
+    },
+    {
+      "ch": 4,
+      "title": "A Banner of Possession",
+      "words": 6214
+    },
+    {
+      "ch": 5,
+      "title": "The Key of Silence",
+      "words": 6214
+    },
+    {
+      "ch": 6,
+      "title": "An Illiterate Stain of Light",
+      "words": 6214
+    },
+    {
+      "ch": 7,
+      "title": "The Desert's Memory of a Wound",
+      "words": 6214
+    },
+    {
+      "ch": 8,
+      "title": "The Substance of White",
+      "words": 6214
+    },
+    {
+      "ch": 9,
+      "title": "A Held Breath of Clay",
+      "words": 6214
+    },
+    {
+      "ch": 10,
+      "title": "The Mountain Un-remembering",
+      "words": 6214
+    },
+    {
+      "ch": 11,
+      "title": "The Weight of Un-struck Sound",
+      "words": 6214
+    }
+  ]
+}
